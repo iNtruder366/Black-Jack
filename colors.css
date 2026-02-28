@@ -1,0 +1,30 @@
+body{
+	font-family:'Trebuchet MS';
+	background-image: url("images/Greenmatt.jpg");
+	background-size:cover;
+	text-align:center;
+	color:white;
+	font-weight:bold;
+	font-size:20px;
+}
+
+
+
+h1 {
+    color: goldenrod;
+}
+
+
+#message-el{
+	font-style:italic;
+}
+
+
+button{
+	color:#016f32;
+	widht:150px;
+	font-size:20px;
+}
+
+
+
