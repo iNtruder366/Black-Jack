@@ -42,6 +42,8 @@ function getRandomCard(){
 
 function startGame(){
 	isAlive=true;
+	cards=[];
+	sum=0;
 	let firstCard=getRandomCard();
 	let secondCard=getRandomCard();
 	cards.push(firstCard);
@@ -52,7 +54,7 @@ function startGame(){
 
 
 function renderGame(){
-	cardsEl.textContent="Cards: " + cards.toString(" ");
+	cardsEl.textContent="Cards: " + cards.join(" ");
 	sumEl.textContent="Sum: "+ sum;
 	if (sum<21){
 		message = "do you want to draw a card";
@@ -69,7 +71,7 @@ function renderGame(){
 }
 
 function newCard(){
-	if (sum<21){
+	if (isAlive===true && hasBlackJack===false){
 		console.log("Drawing a new card from deck");
 		let hard = getRandomCard();
 		sum+=hard;
